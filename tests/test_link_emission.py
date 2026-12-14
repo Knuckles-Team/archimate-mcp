@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import pytest
-from link_sync_support import sync_records
+from link_sync_support import served_edges, sync_records
 from scion_sdk.ingest import load_declaration
 from scion_sdk.links import get_contract, normalize_key
 from scion_sdk.links.contracts import declaration_problem
@@ -104,3 +104,13 @@ async def test_an_unusable_application_name_refuses_its_edge_not_the_run() -> No
         CONTRACT,
     )
     assert [r.source.id for r in relationships] == ["e-2"]
+
+
+@pytest.mark.spec("CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R007")
+async def test_the_served_resources_declaration_carries_the_edge() -> None:
+    (edge,) = await served_edges("archimate_mcp", "archimate-elements")
+    assert (edge.contract, edge.role, edge.relationship) == (
+        CONTRACT,
+        "anchor",
+        "hasLinkKey",
+    )

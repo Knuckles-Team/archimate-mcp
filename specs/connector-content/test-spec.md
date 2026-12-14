@@ -21,9 +21,9 @@ Governing spec: [spec.md](spec.md).
 
 ## Row test entries
 
-- `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R006`: `tests/test_scion_0_17.py::test_the_scion_sdk_0_17_line_is_served` — parses pyproject.toml, asserts every scion-sdk requirement holds >=0.17.0,<0.18, reads uv.lock for a resolved 0.17.x scion-sdk, and imports the SDK RefusalError the served refusals ride on.
+- `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R006`: `tests/test_scion_0_17.py::test_the_scion_sdk_0_17_line_is_served` — parses pyproject.toml, asserts every scion-sdk requirement holds >=0.17.1,<0.18, reads uv.lock for a resolved 0.17.x scion-sdk, and imports the SDK RefusalError the served refusals ride on.
 
-- `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R007`: `tests/test_link_emission.py::test_an_application_element_mints_the_shared_application_key` and `tests/test_link_emission.py::test_an_unusable_application_name_refuses_its_edge_not_the_run` — the declared edge is certified, only application elements carry the key, two names that normalize alike share one key node, and an unusable name is refused for that edge only.
+- `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R007`: `tests/test_link_emission.py::test_an_application_element_mints_the_shared_application_key`, `tests/test_link_emission.py::test_an_unusable_application_name_refuses_its_edge_not_the_run` and `tests/test_link_emission.py::test_the_served_resources_declaration_carries_the_edge` — the declared edge is certified, only application elements carry the key, two names that normalize alike share one key node, an unusable name is refused for that edge only, and the served `connector://resources` declaration carries the edge.
 
 ## Failure modes
 
