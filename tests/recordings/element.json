@@ -5,7 +5,8 @@
     "name": "CRM",
     "documentation": "",
     "properties": {},
-    "layer": "Application"
+    "layer": "Application",
+    "applicationKey": "app:CRM"
   },
   {
     "id": "elem-ac049d83e39841599612beee6654e363",

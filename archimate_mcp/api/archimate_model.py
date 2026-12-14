@@ -143,6 +143,10 @@ def _new_id(prefix: str = "id") -> str:
 # --------------------------------------------------------------------------- #
 # Data classes
 # --------------------------------------------------------------------------- #
+#: Element types that name an application: their name is the application link key.
+APPLICATION_KEY_TYPES = frozenset({"ApplicationComponent", "ApplicationService"})
+
+
 @dataclass
 class Element:
     """An ArchiMate element (a node in the model)."""
@@ -154,7 +158,7 @@ class Element:
     properties: dict[str, str] = field(default_factory=dict)
 
     def to_dict(self) -> dict[str, Any]:
-        return {
+        out: dict[str, Any] = {
             "id": self.id,
             "type": self.type,
             "name": self.name,
@@ -162,6 +166,9 @@ class Element:
             "properties": dict(self.properties),
             "layer": LAYER_OF_TYPE.get(self.type, "Other"),
         }
+        if self.type in APPLICATION_KEY_TYPES and self.name.strip():
+            out["applicationKey"] = f"app:{self.name}"
+        return out
 
 
 @dataclass

@@ -16,6 +16,35 @@ The specs of this repository were read; none owns this capability. This spec sta
 
 In scope: the rows of [requirements.md](requirements.md). Out of scope: the SDK modules and the engine, which own the shared capabilities.
 
+## Cross-connector use cases
+
+### CQ-1 — Which deployed processes load each modelled application?
+
+Classes: `ApplicationService` and `ApplicationLayerElement` here, `ProcessDefinition` and `ProcessInstance` from `camunda-mcp`, `FactSheet` from `leanix-agent`.
+
+- Join keys: the shared application key `app:<name>` and the process key `process:<definition>` of the `process-instance-link` contract.
+- OWL: the anchor edge `hasLinkKey` joins the element to the key node; the engine derives `loadsProcess` over the key; every range is a declared core class.
+- SHACL: each key node carries exactly one `contract` and one `key` value, and the key matches the contract key shape.
+- UQL: match the application elements and the process records that hang off the same key node and return the element, the process definition and the fact sheet.
+
+### CQ-2 — Which scheduled events name a modelled application?
+
+Classes: `ApplicationService` here, `Calendar` from `microsoft-agent`, `CalendarEvent` from `nextcloud-agent`.
+
+- Join keys: the application key `app:<name>` read from the element name and from the event category.
+- OWL: `hasLinkKey` on the element and `loadsProcess` on the calendar reference meet at one key node; the range is a declared core class.
+- SHACL: an event carries at most one process key per category value; a name with no letter or digit carries no key.
+- UQL: match the key node, collect the events that reference it and return each with its start time and the element it belongs to.
+
+### CQ-3 — Which modelled applications have no process instance loaded?
+
+Classes: `ApplicationLayerElement` here, `ProcessInstance` from `camunda-mcp`, `ITComponent` from `leanix-agent`.
+
+- Join keys: the application key `app:<name>` and the process key `process:<definition>`.
+- OWL: `loadsProcess` derived over the key node; the absence of the derived edge is the answer.
+- SHACL: every application element with a usable name has one `hasLinkKey` edge to one key node.
+- UQL: match each application element with its key node and return the elements whose key node has no process-side record.
+
 ## User Scenarios & Testing
 
 ### User Story 1 - The connector serves its packaged content (Priority: P1)

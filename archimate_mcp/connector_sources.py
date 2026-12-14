@@ -25,6 +25,14 @@ SOURCES: tuple[Any, ...] = (
         server="archimate-mcp",
         text_field="documentation",
         title_field="name",
+        edges=[
+            {
+                "relationship": "hasLinkKey",
+                "target_field": "applicationKey",
+                "contract": "process-instance-link",
+                "role": "anchor",
+            },
+        ],
     ),
     source_meta(
         tool="archimate_list_relationships",
