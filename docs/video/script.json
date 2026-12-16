@@ -1,0 +1,47 @@
+{
+  "topic": "archimate-mcp — the connector serves its packaged content",
+  "voice": "af_heart",
+  "speed": 165,
+  "sentences": [
+    {
+      "beat": "hook",
+      "source": "README.md",
+      "text": "Open Exchange Format serialization."
+    },
+    {
+      "beat": "framing",
+      "source": "README.md",
+      "text": "archimate-mcp serves its domain over MCP as an agent-connector-sdk connector."
+    },
+    {
+      "beat": "tools",
+      "source": "README.md",
+      "text": "An operation is enabled unless its <DOMAIN>TOOL toggle is set false."
+    },
+    {
+      "beat": "tools",
+      "source": "README.md",
+      "text": "The single action-routed tool family can be disabled via its toggle env var (set to false)."
+    },
+    {
+      "beat": "connect",
+      "source": "README.md",
+      "text": "Scion SDK core dependency (medulla[full])."
+    },
+    {
+      "beat": "use",
+      "source": "README.md",
+      "text": "Call an operation as act(action='<operation>', params={...}) (ask for reads); find(action='describe', params={'action': '<operation>'}) returns its arguments."
+    },
+    {
+      "beat": "start",
+      "source": "README.md",
+      "text": "The table below is auto-generated from the live server — do not edit by hand."
+    },
+    {
+      "beat": "start",
+      "source": "README.md",
+      "text": "Every variable the server reads, grouped by concern."
+    }
+  ]
+}

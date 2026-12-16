@@ -18,3 +18,7 @@ Each task line reads `- [ ] T001 [P] [US1] <ID>-R012.4 description`. Order is pr
 - [x] T012 [US1] CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R005 Pack extends only the core ontology.
 - [x] T013 [US1] CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R006 Serve the scion-sdk 0.17 line: move the pin, relock, and bind the test.
 - [x] T014 [US1] CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R007 Application elements anchor the process link.
+- [ ] T015 [US1] CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R008 Commit the narration source (docs/video/script.json + scene.json) and the scene content digest record.
+- [ ] T016 [US1] CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R009 Bind the contract test, embed the video by release asset URL in README.md and keep the digest record in step with the sources.
+- [ ] T017 [US1] CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R010 Commit the narration source (docs/video/script.json + scene.json) and the scene content digest record.
+- [ ] T018 [US1] CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R011 Bind the contract test, embed the video by release asset URL in README.md and keep the digest record in step with the sources.
