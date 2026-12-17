@@ -22,3 +22,4 @@ Each task line reads `- [ ] T001 [P] [US1] <ID>-R012.4 description`. Order is pr
 - [ ] T016 [US1] CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R009 ArchiMate operator agent.
 - [ ] T017 [US1] CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R010 ArchiMate Enterprise Architecture Specialist agent.
 - [ ] T018 [US1] CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R011 The connector declares what it provides to the core.
+- [ ] T019 [US1] CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R012 Every hand-written tool states its effect: read, write or destructive.

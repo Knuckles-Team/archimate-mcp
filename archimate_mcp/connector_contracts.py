@@ -48,3 +48,9 @@ ROLES = (
     BusinessRole("architecture-analyst", ("inspect-model", "analyze-dependencies", "mirror-model-to-graph", "start-model", "read-exchange-document"), "Reads a model to answer impact and dependency questions and mirrors it into the knowledge graph."),
 )
 # fmt: on
+
+#: What each hand-written tool does: read, write (adds or edits, recoverable) or destructive
+#: (overwrites, deletes, sends, runs code or changes access); served as the tool's annotations.
+EFFECTS = {
+    "archimate_ingest_model": "write",
+}
