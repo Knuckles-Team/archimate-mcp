@@ -110,7 +110,12 @@
     "guardrails": {
       "approval_required": [
         "archimate_delete_element",
-        "archimate_delete_relationship"
+        "archimate_delete_relationship",
+        "archimate_export_open_exchange",
+        "archimate_import_open_exchange",
+        "archimate_load",
+        "archimate_new_model",
+        "archimate_save"
       ],
       "never": [
         "assert a relationship that archimate_validate_relationship rejects",

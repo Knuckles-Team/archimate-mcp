@@ -53,8 +53,9 @@
     },
     "guardrails": {
       "approval_required": [
+        "archimate_import_open_exchange",
         "archimate_load",
-        "archimate_import_open_exchange"
+        "archimate_new_model"
       ],
       "never": [
         "change the model",

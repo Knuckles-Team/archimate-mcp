@@ -78,8 +78,11 @@
       "approval_required": [
         "archimate_delete_element",
         "archimate_delete_relationship",
+        "archimate_export_open_exchange",
+        "archimate_import_open_exchange",
         "archimate_load",
-        "archimate_import_open_exchange"
+        "archimate_new_model",
+        "archimate_save"
       ],
       "never": [
         "delete an element or relationship without approval",

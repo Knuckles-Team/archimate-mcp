@@ -52,5 +52,27 @@ ROLES = (
 #: What each hand-written tool does: read, write (adds or edits, recoverable) or destructive
 #: (overwrites, deletes, sends, runs code or changes access); served as the tool's annotations.
 EFFECTS = {
+    "archimate_add_connection_to_view": "write",
+    "archimate_add_element": "write",
+    "archimate_add_element_to_view": "write",
+    "archimate_add_folder": "write",
+    "archimate_add_relationship": "write",
+    "archimate_create_view": "write",
+    "archimate_element_types": "read",
+    "archimate_elements_by_type": "read",
+    "archimate_export_open_exchange": "destructive",
+    "archimate_import_open_exchange": "destructive",
     "archimate_ingest_model": "write",
+    "archimate_ingest_to_kg": "write",
+    "archimate_load": "destructive",
+    "archimate_model_summary": "read",
+    "archimate_move_to_folder": "write",
+    "archimate_neighbors": "read",
+    "archimate_new_model": "destructive",
+    "archimate_relationship_types": "read",
+    "archimate_relationships_of": "read",
+    "archimate_save": "destructive",
+    "archimate_update_element": "write",
+    "archimate_update_relationship": "write",
+    "archimate_validate_relationship": "read",
 }
