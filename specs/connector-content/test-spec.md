@@ -21,7 +21,7 @@ Governing spec: [spec.md](spec.md).
 
 ## Row test entries
 
-- `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R006`: `tests/test_scion_0_17.py::test_the_scion_sdk_0_17_line_is_served` — parses pyproject.toml, asserts every scion-sdk requirement holds >=0.17.1,<0.18, reads uv.lock for a resolved 0.17.x scion-sdk, and imports the SDK RefusalError the served refusals ride on.
+- `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R006`: `tests/test_scion_sdk_served.py::test_the_installed_scion_sdk_satisfies_every_declared_requirement` — reads every scion-sdk requirement from pyproject.toml, asserts the installed scion-sdk satisfies each, and drives the SDK RefusalError the served refusals ride on.
 
 - `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R007`: `tests/test_link_emission.py::test_an_application_element_mints_the_shared_application_key`, `tests/test_link_emission.py::test_an_unusable_application_name_refuses_its_edge_not_the_run` and `tests/test_link_emission.py::test_the_served_resources_declaration_carries_the_edge` — the declared edge is certified, only application elements carry the key, two names that normalize alike share one key node, an unusable name is refused for that edge only, and the served `connector://resources` declaration carries the edge.
 
@@ -29,5 +29,5 @@ Governing spec: [spec.md](spec.md).
 
 | Row | Invalid input | Missing dependency | Concurrency or race | Partial failure | Retry and idempotency | Timeout or limit | Authz boundary | Upgrade, migration, rollback |
 |---|---|---|---|---|---|---|---|---|
-| `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R006` | n/a: the row reads a manifest and a lock, it takes no input | n/a: the dependency set is fixed by pyproject.toml | n/a: resolution is single-threaded at build time | n/a: the manifest and the lock resolve whole or not at all | n/a: reading them is a pure read | n/a: no I/O beyond the local files | n/a: the row holds no credential | `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R006` (the bound test fails when a pin leaves the 0.17 line or the lock resolves another line) |
+| `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R006` | n/a: the row reads a manifest and the installed distribution, it takes no input | n/a: the dependency set is fixed by pyproject.toml | n/a: resolution is single-threaded at build time | n/a: an unsatisfied requirement fails the bound test whole | n/a: reading them is a pure read | n/a: no I/O beyond the local files | n/a: the row holds no credential | `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R006` (the bound test fails when the installed scion-sdk leaves a declared range) |
 | `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R007` | an application name with no letter or digit: that edge is refused `LINK_KEY_INVALID` and counted | none: the key function ships in the SDK | n/a: the sync is one sequential read | the refused edge is left out and the record and its other edges are kept | the key node id is a pure function of the key, so a replay mints the same node | a key longer than the contract limit is refused like any unusable key | n/a: the row holds no credential | `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R007` (the bound test fails when the edge, the role or the key rule changes) |

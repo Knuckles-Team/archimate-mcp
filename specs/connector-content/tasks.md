@@ -16,5 +16,5 @@ Each task line reads `- [ ] T001 [P] [US1] <ID>-R012.4 description`. Order is pr
 - [ ] T010 [US2] CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R004.2 Exchange import refusal and evidence.
 - [ ] T011 [US2] CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R004.3 Register the import sink and prove the path.
 - [x] T012 [US1] CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R005 Pack extends only the core ontology.
-- [x] T013 [US1] CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R006 Serve the scion-sdk 0.17 line: move the pin, relock, and bind the test.
+- [x] T013 [US1] CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R006 Run on the scion-sdk the connector declares: bind the installed-version test.
 - [x] T014 [US1] CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R007 Application elements anchor the process link.
