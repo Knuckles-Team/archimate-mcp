@@ -165,7 +165,7 @@ The table below is auto-generated from the live server — do not edit by hand.
 | `archi_view` | intent | Create views (diagrams) and place elements/connections on them. |
 | `archimate_ingest_model` | intent | Natively ingest the ArchiMate model into medulla as typed nodes. |
 
-_7 intent tool(s) · 0 operation(s). Call an operation as `act(action='<operation>', params={...})` (`ask` for reads); `find(action='describe', params={'action': '<operation>'})` returns its arguments. An operation is enabled unless its `<DOMAIN>TOOL` toggle is set false. Auto-generated — do not edit._
+_7 intent tool(s) · 0 operation(s). Call an operation as `act(op='<operation>', params={...})` (`ask` for reads); `find(op='<operation>')` returns its arguments. An operation is enabled unless its `<DOMAIN>TOOL` toggle is set false. Auto-generated — do not edit._
 <!-- MCP-TOOLS-TABLE:END -->
 
 ---
