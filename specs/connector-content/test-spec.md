@@ -6,6 +6,7 @@ Governing spec: [spec.md](spec.md).
 |---|---|---|---|
 | T-001 | `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R001` | `tests/test_default_content_surfaces.py` | The listings include the packaged skills, ontology and prompts. |
 | T-002 | `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R005` | `tests/test_pack_extends_core.py` | No core term is redeclared and no retired IRI base remains. |
+| T-003 | `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R008` | `tests/test_connector_declaration.py::test_the_declaration_names_only_what_the_connector_serves` | Test: every named tool and parameter is served. |
 
 ## Rows awaiting bound tests
 - `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R002`: planned proof `tests/test_access_contracts.py::test_competency_contracts_certified`. Expected: Each entity has a contract whose operation is the existing tool and whose recording validates against it.. Refusal: A contract naming a column absent from the ontology properties or a missing recording fails certification..
@@ -31,3 +32,4 @@ Governing spec: [spec.md](spec.md).
 |---|---|---|---|---|---|---|---|---|
 | `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R006` | n/a: the row reads a manifest and the installed distribution, it takes no input | n/a: the dependency set is fixed by pyproject.toml | n/a: resolution is single-threaded at build time | n/a: an unsatisfied requirement fails the bound test whole | n/a: reading them is a pure read | n/a: no I/O beyond the local files | n/a: the row holds no credential | `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R006` (the bound test fails when the installed scion-sdk leaves a declared range) |
 | `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R007` | an application name with no letter or digit: that edge is refused `LINK_KEY_INVALID` and counted | none: the key function ships in the SDK | n/a: the sync is one sequential read | the refused edge is left out and the record and its other edges are kept | the key node id is a pure function of the key, so a replay mints the same node | a key longer than the contract limit is refused like any unusable key | n/a: the row holds no credential | `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R007` (the bound test fails when the edge, the role or the key rule changes) |
+| `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R008` | n/a: the declaration is authored code | n/a: it needs only the SDK | n/a: read once at start | n/a: built whole | n/a: deterministic | n/a: bounded | n/a: it gates certification only | n/a: older SDKs never import the module |

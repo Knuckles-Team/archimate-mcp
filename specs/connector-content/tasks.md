@@ -18,3 +18,4 @@ Each task line reads `- [ ] T001 [P] [US1] <ID>-R012.4 description`. Order is pr
 - [x] T012 [US1] CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R005 Pack extends only the core ontology.
 - [x] T013 [US1] CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R006 Run on the scion-sdk the connector declares: bind the installed-version test.
 - [x] T014 [US1] CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R007 Application elements anchor the process link.
+- [ ] T015 [US1] CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R008 The connector declares what it provides to the core.
