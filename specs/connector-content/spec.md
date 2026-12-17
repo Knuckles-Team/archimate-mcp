@@ -79,12 +79,18 @@ The engine reads this system's documents or records through the connector and se
 - **FR-003**: The model exchange document as a federated pack source. Rows: `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R003`.
 - **FR-004**: Governed import sink for exchange documents. Rows: `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R004`.
 - **FR-005**: Pack extends only the core ontology. Rows: `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R005`.
+- **FR-006**: Architecture analyst agent. Rows: `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R008`.
+- **FR-007**: ArchiMate operator agent. Rows: `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R009`.
+- **FR-008**: ArchiMate Enterprise Architecture Specialist agent. Rows: `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R010`.
 
 ## Success Criteria
 
 - **SC-001**: `resources/list` includes `skill://` and `ontology://`; `prompts/list` includes each packaged prompt. Rows: `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R001`.
 - **SC-002**: Declare access contracts for the competency reads of archimate-mcp. Rows: `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R002`.
 - **SC-005**: No pack term redeclares a core term and no retired IRI base remains. Rows: `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R005`.
+- **SC-006**: The prompt `archimate-architecture-analyst` is named by exactly one row that states its outcome, tools, changes, approvals and refusals. Rows: `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R008`.
+- **SC-007**: The prompt `archimate-operator` is named by exactly one row that states its outcome, tools, changes, approvals and refusals. Rows: `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R009`.
+- **SC-008**: The prompt `enterprise_architecture_specialist` is named by exactly one row that states its outcome, tools, changes, approvals and refusals. Rows: `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R010`.
 
 ## Assumptions
 
@@ -98,3 +104,6 @@ The engine reads this system's documents or records through the connector and se
 | FR-001 | `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R001` | [plan.md](plan.md) | T-001 | [test-spec.md](test-spec.md) |
 | FR-002 | `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R002` | [plan.md](plan.md) | T-002 | [test-spec.md](test-spec.md) |
 | FR-005 | `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R005` | [plan.md](plan.md) | T-002 | [test-spec.md](test-spec.md) |
+| FR-006 | `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R008` | [plan.md](plan.md) | T-003 | [test-spec.md](test-spec.md) |
+| FR-007 | `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R009` | [plan.md](plan.md) | T-004 | [test-spec.md](test-spec.md) |
+| FR-008 | `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R010` | [plan.md](plan.md) | T-005 | [test-spec.md](test-spec.md) |

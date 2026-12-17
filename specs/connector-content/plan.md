@@ -59,6 +59,9 @@ The repository pre-commit hooks apply: `ruff-format`, `connector-standard`, `sec
 
 1. `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R001`: the `archimate-mcp` console script (`scion_sdk.cli:serve`) loads the `scion_sdk.connector` entry point `archimate_mcp:connector` (`archimate_mcp/__init__.py:83`), which the SDK `build_server` turns into the served MCP server and its resources and prompts.
 2. `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R002`: arbora calls `fleet.call` for the existing read tool `archimate_list_elements and archimate_list_relationships` (`register_archi_tools` at `archimate_mcp/mcp/mcp_archi.py:28`; client methods `list_elements` at `archimate_mcp/api/api_client_archi.py:177` and `list_relationships` at line 305) -> the connector source in `archimate_mcp/connector_sources.py` -> the packaged `archimate_mcp/ontology/access_contracts.ttl` (planned, not yet present).
+3. `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R008`: MCP `prompts/list` -> `archimate_mcp/prompts/archimate-architecture-analyst.json` served by the SDK from the package.
+4. `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R009`: MCP `prompts/list` -> `archimate_mcp/prompts/archimate-operator.json` served by the SDK from the package.
+5. `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R010`: MCP `prompts/list` -> `archimate_mcp/prompts/enterprise_architecture_specialist.json` served by the SDK from the package.
 
 ## Cross-repo seams
 

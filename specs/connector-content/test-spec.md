@@ -6,6 +6,9 @@ Governing spec: [spec.md](spec.md).
 |---|---|---|---|
 | T-001 | `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R001` | `tests/test_default_content_surfaces.py` | The listings include the packaged skills, ontology and prompts. |
 | T-002 | `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R005` | `tests/test_pack_extends_core.py` | No core term is redeclared and no retired IRI base remains. |
+| T-003 | `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R008` | `tests/test_agent_rows.py` | The prompt `archimate-architecture-analyst` has exactly one row and the row names only tools the prompt holds. |
+| T-004 | `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R009` | `tests/test_agent_rows.py` | The prompt `archimate-operator` has exactly one row and the row names only tools the prompt holds. |
+| T-005 | `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R010` | `tests/test_agent_rows.py` | The prompt `enterprise_architecture_specialist` has exactly one row and the row names only tools the prompt holds. |
 
 ## Rows awaiting bound tests
 - `CONN-ARCHIMATE-MCP-CONNECTOR-CONTENT-R002`: planned proof `tests/test_access_contracts.py::test_competency_contracts_certified`. Expected: Each entity has a contract whose operation is the existing tool and whose recording validates against it.. Refusal: A contract naming a column absent from the ontology properties or a missing recording fails certification..
