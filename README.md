@@ -1,4 +1,7 @@
 # Archimate Mcp
+
+[![Pages](https://img.shields.io/badge/pages-knuckles--team.github.io/archimate--mcp-blue)](https://knuckles-team.github.io/archimate-mcp/) [![Canopy](https://img.shields.io/badge/canopy-archimate--mcp-green)](https://knuckles-team.github.io/architecture/#repo=archimate-mcp) [![Org](https://img.shields.io/badge/org-knuckles--team-lightgrey)](https://knuckles-team.github.io/)
+
 ## MCP
 
 ![PyPI - Version](https://img.shields.io/pypi/v/archimate-mcp)

@@ -1,17 +1,23 @@
-# archimate-mcp
+# ArchiMate
 
-agent** — full ArchiMate 3.x authoring for AI agents, with round-trip Open Group
-Model Exchange File Format so models open directly in
-[Archi](https://www.archimatetool.com/).
+Connects to ArchiMate models: list elements and relationships, build views, move items into folders, and export or import models.
 
-!!! info "Official documentation"
-    This site is the canonical reference for `archimate-mcp`, maintained alongside
-    every release.
+**Ask your agent**
 
-[![PyPI](https://img.shields.io/pypi/v/archimate-mcp)](https://pypi.org/project/archimate-mcp/)
-![MCP Server](https://badge.mcpx.dev?type=server 'MCP Server')
-[![License](https://img.shields.io/pypi/l/archimate-mcp)](https://github.com/Knuckles-Team/archimate-mcp/blob/main/LICENSE)
-[![GitHub](https://img.shields.io/badge/source-GitHub-181717?logo=github)](https://github.com/Knuckles-Team/archimate-mcp)
+- Which elements are in the application layer of this model?
+- Show me the views that already exist in this model.
+- Which applications depend on the database element?
+
+**Use it through Arbora.** Connect your assistant once with `arbora plugin install --harness <your harness>`,
+then ask in plain words, or look for its tools with `find(intent="ArchiMate tools")`. [How to use Arbora](/use/).
+
+**Install it on its own**
+
+```
+pip install archimate-mcp
+```
+
+**What needs your approval.** Anything that changes data asks first, for example `archimate_add_connection_to_view`, `archimate_add_element`, `archimate_add_element_to_view`, `archimate_add_folder`.
 
 ## Overview
 
